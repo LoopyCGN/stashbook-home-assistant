@@ -3,7 +3,7 @@
   "config": {
     "step": {
       "user": {
-        "description": "Enter the base URL, for example https://stashbook.example.org. A status-only key is enough.",
+        "description": "Enter the Stashbook base URL without the API path. A status-only key is enough.",
         "data": {
           "name": "Display name",
           "url": "Stashbook URL",

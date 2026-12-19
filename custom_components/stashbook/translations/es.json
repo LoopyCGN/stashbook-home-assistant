@@ -3,7 +3,7 @@
   "config": {
     "step": {
       "user": {
-        "description": "Introduce la dirección base, por ejemplo https://stashbook.example.org. Basta una clave de «Solo estado».",
+        "description": "Introduce la dirección base de Stashbook sin la ruta de la API. Basta una clave de «Solo estado».",
         "data": {
           "name": "Nombre visible",
           "url": "Dirección de Stashbook",
