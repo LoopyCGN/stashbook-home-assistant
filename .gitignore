@@ -4,3 +4,10 @@ __pycache__/
 dist/
 *.pyc
 .env
+
+# Local planning and work files
+/.local/
+[Tt][Oo][Dd][Oo].md
+[Rr][Oo][Aa][Dd][Mm][Aa][Pp].md
+*[Pp]lan.md
+*.local.md
